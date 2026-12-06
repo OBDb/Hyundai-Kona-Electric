@@ -2,6 +2,14 @@ command_id: 7E5.7ED.2101
 test_cases:
 - expected_values:
     KONAEV_CHARGER_AC_INPUT_V: 0
+    KONAEV_CHARGER_T: -50
+  response: |-
+    7ED101A6101DFE00000
+    7ED2100010001000000
+    7ED22000D3205CB05C4
+    7ED2304310000095300
+- expected_values:
+    KONAEV_CHARGER_AC_INPUT_V: 0
     KONAEV_CHARGER_T: -11
   response: |-
     7ED101A6101DFE00000
