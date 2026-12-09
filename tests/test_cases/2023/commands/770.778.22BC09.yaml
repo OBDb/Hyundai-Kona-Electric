@@ -6,3 +6,9 @@ test_cases:
   response: |-
     778100B62BC09000000
     778210000000000AAAA
+- expected_values:
+    KONAEV_HL_HIGH: 0
+    KONAEV_HL_LOW: 0
+  response: |-
+    778100B62BC09000030
+    778210000000000AAAA
