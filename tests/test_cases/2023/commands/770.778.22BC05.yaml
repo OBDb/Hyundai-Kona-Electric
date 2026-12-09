@@ -6,6 +6,11 @@ test_cases:
     778100B62BC053F1320
     778210000000000AAAA
 - expected_values:
+    KONAEV_HAZARD_SW: 0
+  response: |-
+    778100B62BC053F1320
+    778210000400000AAAA
+- expected_values:
     KONAEV_HAZARD_SW: 80
   response: |-
     778100B62BC053F1320

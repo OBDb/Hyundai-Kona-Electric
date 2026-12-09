@@ -3,6 +3,11 @@ test_cases:
 - expected_values:
     KONAEV_DEFOG_LIGHT: 0
   response: |-
+    778100B62BC07000190
+    778213000000900AAAA
+- expected_values:
+    KONAEV_DEFOG_LIGHT: 0
+  response: |-
     778100B62BC07004193
     77821FC00000900AAAA
 - expected_values:
