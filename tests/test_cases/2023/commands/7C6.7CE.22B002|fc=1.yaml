@@ -72,6 +72,13 @@ test_cases:
     7CE2265EC007E07DCFE
 - expected_values:
     KONAEV_ODO_KM: 0
+    KONAEV_ODO_MI: 26124
+  response: |-
+    7CE100F62B002D00000
+    7CE21001AB400000000
+    7CE22660C007E07DCFE
+- expected_values:
+    KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26120
   response: |-
     7CE100F62B002D00000
