@@ -137,6 +137,18 @@ test_cases:
     7EA22641D1F08C87534
     7EA2304080805000000
 - expected_values:
+    KONAEV_VSS: 6.55
+  response: "21014\n7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 5A 24 06 13 03 \n7EA
+    22 00 00 8F 02 8A 75 34 \n7EA 23 04 08 08 05 00 00 00 "
+- expected_values:
+    KONAEV_VSS: 36.02
+  response: "21014\n7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 5A 31 0D 86 06 \n7EA
+    22 44 2F 12 0E 6D 75 34 \n7EA 23 04 08 08 05 00 00 00 "
+- expected_values:
+    KONAEV_VSS: 24.58
+  response: "21014\n7EA 10 18 61 01 FF F8 00 00 \n7EA 21 09 28 5A E7 09 E2 04 \n7EA
+    22 04 14 9A 09 77 75 34 \n7EA 23 04 08 08 05 00 00 00 "
+- expected_values:
     KONAEV_VSS: 0
   response: |-
     21014

@@ -2,6 +2,11 @@ command_id: 7C6.7CE.22B002|fc=1
 test_cases:
 - expected_values:
     KONAEV_ODO_KM: 0
+    KONAEV_ODO_MI: 26208
+  response: "22B002\n7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 1A BD 00 00 00 00 \n7CE
+    22 66 60 00 7E 07 DC FE "
+- expected_values:
+    KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26120
   response: |-
     22B002
@@ -34,12 +39,12 @@ test_cases:
     7CE2265FF007E07DCFE
 - expected_values:
     KONAEV_ODO_KM: 0
-    KONAEV_ODO_MI: 26201
+    KONAEV_ODO_MI: 26209
   response: |-
     22B002
     7CE100F62B002D00000
-    7CE21001ABE00000000
-    7CE226659007E07DCFE
+    7CE21001ABC00000000
+    7CE226661007E07DCFE
 - expected_values:
     KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26118
