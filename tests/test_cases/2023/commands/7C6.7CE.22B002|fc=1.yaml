@@ -15,6 +15,14 @@ test_cases:
     7CE226608007E07DCFE
 - expected_values:
     KONAEV_ODO_KM: 0
+    KONAEV_ODO_MI: 26217
+  response: |-
+    22B002
+    7CE100F62B002D00000
+    7CE21001AB300000000
+    7CE226669007E07DCFE
+- expected_values:
+    KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26112
   response: |-
     22B002
@@ -37,14 +45,6 @@ test_cases:
     7CE100F62B002D00000
     7CE21001AB900000000
     7CE2265FF007E07DCFE
-- expected_values:
-    KONAEV_ODO_KM: 0
-    KONAEV_ODO_MI: 26209
-  response: |-
-    22B002
-    7CE100F62B002D00000
-    7CE21001ABC00000000
-    7CE226661007E07DCFE
 - expected_values:
     KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26118
