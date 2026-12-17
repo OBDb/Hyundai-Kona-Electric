@@ -17,9 +17,19 @@ test_cases:
     22 66 80 00 7E 07 DC FE "
 - expected_values:
     KONAEV_ODO_KM: 0
+    KONAEV_ODO_MI: 26256
+  response: "22B002\n7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 1A B9 00 00 00 00 \n7CE
+    22 66 90 00 7E 07 DC FE "
+- expected_values:
+    KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26208
   response: "22B002\n7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 1A BD 00 00 00 00 \n7CE
     22 66 60 00 7E 07 DC FE "
+- expected_values:
+    KONAEV_ODO_KM: 0
+    KONAEV_ODO_MI: 26256
+  response: "22B002\n7CE 10 0F 62 B0 02 D0 00 00 \n7CE 21 00 FF 00 00 00 00 00 \n7CE
+    22 66 90 00 7E 07 DC FE "
 - expected_values:
     KONAEV_ODO_KM: 0
     KONAEV_ODO_MI: 26120
