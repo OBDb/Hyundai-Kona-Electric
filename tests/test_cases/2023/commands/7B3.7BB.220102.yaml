@@ -32,6 +32,14 @@ test_cases:
     22 FF 00 21 00 01 5B 0B "
 - expected_values:
     KONAEV_HVAC_COOLANT_T: 87.5
+    KONAEV_HVAC_INVERTER_T: -33
+  response: |-
+    220102
+    7BB101462010201F800
+    7BB2100FFFFFFFFFFFF
+    7BB22FF000E00015A0D
+- expected_values:
+    KONAEV_HVAC_COOLANT_T: 87.5
     KONAEV_HVAC_INVERTER_T: -32.5
   response: |-
     220102
