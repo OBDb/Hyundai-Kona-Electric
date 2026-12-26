@@ -298,8 +298,8 @@
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E003"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "KONAEV_HSG_T", "path": "Engine", "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Hybrid starter generator temperature"},
-    {"id": "KONAEV_GCU_T", "path": "Engine", "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Generator controller temperature"}
+    {"id": "KONAEV_HSG_T", "path": "Engine", "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Hybrid starter generator temperature, raw bytes"},
+    {"id": "KONAEV_GCU_T", "path": "Engine", "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Generator controller temperature, raw bytes"}
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E009"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -314,10 +314,10 @@
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E100"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "KONAEV_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65.53,              "div": 1000,              "unit": "volts"   }, "name": "Low voltage converter output voltage"},
-    {"id": "KONAEV_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 655,                "div": 100,               "unit": "amps"    }, "name": "Low voltage converter output current"},
-    {"id": "KONAEV_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 6553,               "div": 10,                "unit": "volts"   }, "name": "Low voltage converter input voltage"},
-    {"id": "KONAEV_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 328,   "min": -327, "div": 100,  "add": -327, "unit": "amps"    }, "name": "Aux battery current"},
+    {"id": "KONAEV_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter output voltage, raw bytes"},
+    {"id": "KONAEV_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter output current, raw bytes"},
+    {"id": "KONAEV_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter input voltage, raw bytes"},
+    {"id": "KONAEV_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Aux battery current, raw bytes"},
     {"id": "KONAEV_AUX_BAT_ST_CHG",           "path": "Battery", "fmt": {"bix": 128, "len": 8,  "max": 255,                                          "unit": "percent" }, "name": "Aux battery state of charge"},
     {"id": "KONAEV_AUX_BAT_T",                "path": "Battery", "fmt": {"bix": 152, "len": 16, "max": 32727, "min": -40,  "div": 2,    "add": -40,  "unit": "celsius" }, "name": "Aux battery temperature"}
   ]},
