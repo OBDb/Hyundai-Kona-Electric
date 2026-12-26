@@ -272,6 +272,11 @@
     {"id": "KONAEV_DISCONNECTOR_INVERTER_PWM_DUTY",      "path": "Engine", "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 100,                  "mul": 78.125, "div": 10000,               "sign": true,                        "unit": "percent"     },                                             "name": "Disconnector inverter PWM duty"},
     {"id": "KONAEV_DISCONNECTOR_ZERO_COUNT_OFFSET",      "path": "Engine", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 32767, "min": -32768,                                            "sign": true,                        "unit": "scalar"      },                                             "name": "Disconnector zero count offset"}
   ]},
+{ "hdr": "7E3", "rax": "7EB", "fcm1": true, "dbg": true, "cmd": {"21": "02"}, "freq": 60, "filter": { "years": [2019] },
+  "signals": [
+    {"id": "KONAEV_INV_T_2102",   "path": "Engine", "fmt": {"bix": 112, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "Inverter temperature, candidate"},
+    {"id": "KONAEV_MOTOR_T_2102", "path": "Engine", "fmt": {"bix": 120, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "Motor temperature, candidate"}
+  ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "0102"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "KONAEV_MOTOR_T_7E3",    "path": "Engine", "fmt": {"bix": 88, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "Motor temperature"},
