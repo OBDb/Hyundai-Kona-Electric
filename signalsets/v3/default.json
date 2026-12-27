@@ -314,12 +314,12 @@
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E100"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "KONAEV_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter output voltage, raw bytes"},
-    {"id": "KONAEV_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter output current, raw bytes"},
-    {"id": "KONAEV_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Low voltage converter input voltage, raw bytes"},
-    {"id": "KONAEV_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 65535,                                        "unit": "scalar"  }, "name": "Aux battery current, raw bytes"},
-    {"id": "KONAEV_AUX_BAT_ST_CHG",           "path": "Battery", "fmt": {"bix": 128, "len": 8,  "max": 255,                                          "unit": "percent" }, "name": "Aux battery state of charge"},
-    {"id": "KONAEV_AUX_BAT_T",                "path": "Battery", "fmt": {"bix": 152, "len": 16, "max": 32727, "min": -40,  "div": 2,    "add": -40,  "unit": "celsius" }, "name": "Aux battery temperature"}
+    {"id": "KONAEV_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65535, "unit": "scalar" }, "name": "Low voltage converter output voltage, raw bytes"},
+    {"id": "KONAEV_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 65535, "unit": "scalar" }, "name": "Low voltage converter output current, raw bytes"},
+    {"id": "KONAEV_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 65535, "unit": "scalar" }, "name": "Low voltage converter input voltage, raw bytes"},
+    {"id": "KONAEV_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Aux battery current, raw bytes"},
+    {"id": "KONAEV_AUX_BAT_ST_CHG",           "path": "Battery", "fmt": {"bix": 128, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Aux battery state of charge, raw byte"},
+    {"id": "KONAEV_AUX_BAT_T",                "path": "Battery", "fmt": {"bix": 152, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Aux battery temperature, raw bytes"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "fcm1": true, "cmd": {"22": "0101"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2025 },
   "signals": [
